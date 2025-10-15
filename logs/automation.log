@@ -1,0 +1,4 @@
+2025-09-07 11:09:59.140 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\QCCA22\OpencartV151\master.xml"
+2025-09-07 11:09:59.635 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\QCCA22\OpencartV151\master.xml
+
